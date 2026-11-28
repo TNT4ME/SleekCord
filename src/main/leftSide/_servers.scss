@@ -8,12 +8,15 @@
     margin-bottom: unset;
 }
 
-.stack_dbd263.scroller_5dqHTG.none_d125d2.scrollerBase_d125d2:after {
-    color: transparent;
+.scroller_5dqHTG:after {
+    position: relative;
+    left: 6px;
+
+    color: color-mix(in srgb, var($txt), transparent 99.1%);
     background: none;
     white-space: pre-wrap;
     font-family: var($code);
-    content: "By TNT4\00000aME ඞ :D\00000a1234567\00000aI<3Teto\00000a:3\00000a>_<\00000anyaa~~\00000ameow\00000amrrp\00000aฅ^•ﻌ•^ฅ";
+    content: "By\00000aJune:3\00000a123456\00000aI <3\00000aTeto:3\00000a>~<\00000anyaa~~\00000ameow\00000amrrp\00000aฅ^•ﻌ•^ฅ";
 }
 //--------------------------------------------------------------------//
 

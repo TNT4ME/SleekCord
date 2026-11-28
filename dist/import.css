@@ -59,6 +59,7 @@ body {
 .bg_Fd0FEH,
 .chat_z_gUBg,
 .chatContent_z_gUBg,
+.wrapper_gFyPwI, .wrapper_oITdBA,
 .tabBody_zrUwGA,
 .nowPlayingColumn_zrUwGA {
   background: none;
@@ -493,25 +494,48 @@ div.app_a3002d > div > div.layers__960e4.layers__160d8 > div > div > div > div.b
   background: var(--mention-foreground);
 }
 
-.themedBackground_2x8-Qn {
-  background: var(--chat-background-default);
+.channelTextArea_z_gUBg {
+  background: none;
 }
 
-.channelTextArea_z_gUBg:not(.highlighted_z_gUBg) {
+.channelTextArea_2x8-Qn:hover,
+.channelTextArea_2x8-Qn:focus-within {
+  outline: 2px solid var(--text-brand);
+}
+
+.channelTextArea_2x8-Qn {
   border: none;
 }
 
-.channelTextArea_z_gUBg:not(.highlighted_z_gUBg):hover {
-  outline: 2px solid var(--text-brand);
+.operations_h_zE4S > a {
+  color: var(--SL-accentCol);
+}
+
+.scroller_8AE1Qq {
+  bottom: 24px;
+}
+
+.scrollerSpacer_8AE1Qq {
+  height: 24px;
+}
+
+.form_z_gUBg {
+  bottom: var(--space-xs);
 }
 
 /*Cool glow border
 thanks to someone for the idea
-i saw it somewhere on dc but i cant find it anymore*/
-.placeholder__1b31f {
-  color: var(--text-brand);
+i saw it somewhere on dc but i cant find it anymore
+.channelTextArea_z_gUBg:not(.highlighted_z_gUBg):hover {
+    border: none;
+    box-shadow: 0px 0px 3px color-mix(in oklch, var($acc) 90%, transparent),
+    0px 0px 5px color-mix(in oklch, var($acc) 80%, transparent);
+}*/
+.placeholder_SHcSVi {
+  color: var(--accC);
 }
 
+.chatGradient_8AE1Qq,
 .chatTypingGradientAtBottom_8AE1Qq,
 .chatTypingGradientNotAtBottom_8AE1Qq {
   background: none;
@@ -693,16 +717,16 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   background: none;
 }
 
-.container__H5ozaj {
+.container_H5ozaj {
   padding-bottom: unset;
 }
 
-.scroller__629e4:after {
-  color: transparent;
+.scroller_ysO7Gy:after {
+  color: color-mix(in srgb, var(--text-default), transparent 99.1%);
   background: none;
   white-space: pre-wrap;
   font-family: var(--SL-code);
-  content: "By TNT4ME ඞ :D\a 1234567\aI <3 Teto 0401\a cool mc shader\ahttps://modrin\ath.com/shader/\apaintbound\aJamie Paige ma\akes cool music\a Cadmium Colors";
+  content: "By June :3\a 123456\aI <3 Teto 0401\a cool mc shader\ahttps://modrin\ath.com/shader/\apaintbound\aJamie Paige ma\akes cool music\a Cadmium Colors";
 }
 
 .header_f37cb1 {
@@ -799,12 +823,14 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   margin-bottom: unset;
 }
 
-.stack_dbd263.scroller_5dqHTG.none_d125d2.scrollerBase_d125d2:after {
-  color: transparent;
+.scroller_5dqHTG:after {
+  position: relative;
+  left: 6px;
+  color: color-mix(in srgb, var(--text-default), transparent 99.1%);
   background: none;
   white-space: pre-wrap;
   font-family: var(--SL-code);
-  content: "By TNT4\aME ඞ :D\a 1234567\aI<3Teto\a:3\a>_<\anyaa~~\ameow\amrrp\aฅ^•ﻌ•^ฅ";
+  content: "By\aJune:3\a 123456\aI <3\aTeto:3\a>~<\anyaa~~\ameow\amrrp\aฅ^•ﻌ•^ฅ";
 }
 
 .wrapper__6e9f8.selected__6e9f8 .childWrapper__6e9f8, .wrapper__6e9f8:hover .childWrapper__6e9f8 {

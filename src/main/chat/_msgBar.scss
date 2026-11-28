@@ -1,27 +1,39 @@
 @use '../../var' as *;
 
 //-----------------------------------bg-----------------------------------//
-.themedBackground_2x8-Qn {background: var($msgBar);}
+.channelTextArea_z_gUBg {background: none;}
 
-.channelTextArea_z_gUBg:not(.highlighted_z_gUBg) {border: none;} //msg bar
-.channelTextArea_z_gUBg:not(.highlighted_z_gUBg):hover {
+.channelTextArea_2x8-Qn:hover,
+.channelTextArea_2x8-Qn:focus-within {
     outline: 2px solid var($acc);
 }
+.channelTextArea_2x8-Qn {border: none;}
+
+//edit msg
+.operations_h_zE4S > a {color: var(--SL-accentCol);}
+
+//FIX: chat behind bar
+.scroller_8AE1Qq {bottom: 24px;}
+.scrollerSpacer_8AE1Qq {height: 24px;}
+
+//FIX: bottom gap
+.form_z_gUBg {bottom: var(--space-xs);}
 
 /*Cool glow border
 thanks to someone for the idea
-i saw it somewhere on dc but i cant find it anymore*/
-// .channelTextArea_z_gUBg:not(.highlighted_z_gUBg):hover {
-//     border: none;
-//     box-shadow: 0px 0px 3px color-mix(in oklch, var($acc) 90%, transparent),
-//     0px 0px 5px color-mix(in oklch, var($acc) 80%, transparent);
-// }
+i saw it somewhere on dc but i cant find it anymore
+.channelTextArea_z_gUBg:not(.highlighted_z_gUBg):hover {
+    border: none;
+    box-shadow: 0px 0px 3px color-mix(in oklch, var($acc) 90%, transparent),
+    0px 0px 5px color-mix(in oklch, var($acc) 80%, transparent);
+}*/
 
 //Placeholder text
-.placeholder__1b31f {color: var($acc)}
-//------------------------------------------------------------------------//
+.placeholder_SHcSVi {color: var($accC)}
+//------------------------------------------------------------------------//z
 
 //useless gradient bar
+.chatGradient_8AE1Qq,
 .chatTypingGradientAtBottom_8AE1Qq,
 .chatTypingGradientNotAtBottom_8AE1Qq {
     background: none;
@@ -30,7 +42,7 @@ i saw it somewhere on dc but i cant find it anymore*/
 //---------------------------------file upload---------------------------------//
 .upload_aa605f {
     background: none;
-    backdrop-filter: blur(var($blur)); /*need to fix*/
+    backdrop-filter: blur(var($blur)); //FIXME
 }
 
 .mediaContainer__41ea0 > div:not([aria-expanded=false]) > div {background: none;}
