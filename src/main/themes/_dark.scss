@@ -9,7 +9,7 @@
     --interactive-text-default: var(--SL-mainCol);
 
     --chat-background-default: var(--SL-msgBar);
-    
+
     --text-brand: var(--SL-accentCol);
     --blurple-50: var(--SL-accentCol);
     --primary-400: var(--SL-accentCol);
@@ -20,6 +20,7 @@
     --icon-feedback-warning: var(--SL-accentCol);
     --control-brand-foreground: var(--SL-accentCol);
     --interactive-background-hover: var(--SL-accentCol);
+    --reaction-text-reacted-default: var(--SL-accentCol);
     --control-primary-background-hover: var(--SL-accentCol);
     --control-primary-background-default: var(--SL-accentCol);
     --control-secondary-background-hover: var(--SL-accentCol);
@@ -48,6 +49,7 @@
     --control-secondary-background-default: var(--SL-accentB);
 
     --accC: var(--SL-accentC);
+    --accD: var(--SL-accentD);
 
     --mention-foreground: var(--SL-mentionCol);
     --mention-background: var(--SL-mentionColBg);
@@ -60,6 +62,7 @@
     --text-subtle: var(--SL-txtCol);
     --text-strong: var(--SL-txtCol);
     --text-default: var(--SL-txtCol);
+    --interactive-text-active: var(--SL-txtCol);
     --interactive-text-default: var(--SL-txtCol);
     --control-primary-text-default: var(--SL-txtCol);
     --control-secondary-text-default: var(--SL-txtCol);

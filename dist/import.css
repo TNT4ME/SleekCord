@@ -11,6 +11,7 @@
   --SL-accentA: color-mix(in oklab, var(--SL-accentCol), transparent 70%);
   --SL-accentB: color-mix(in oklab, var(--SL-accentCol), transparent 85%);
   --SL-accentC: color-mix(in oklab, var(--SL-accentCol), black 25%);
+  --SL-accentD: color-mix(in oklab, var(--SL-accentCol), transparent 60%);
   --SL-accentA-light: color-mix(in oklab, var(--SL-accentCol-light), transparent 70%);
   --SL-accentB-light: color-mix(in oklab, var(--SL-accentCol-light), transparent 85%);
   --SL-accentC-light: color-mix(in oklab, var(--SL-accentCol-light), black 25%);
@@ -61,7 +62,14 @@ body {
 .chatContent_z_gUBg,
 .wrapper_gFyPwI, .wrapper_oITdBA,
 .tabBody_zrUwGA,
-.nowPlayingColumn_zrUwGA {
+.nowPlayingColumn_zrUwGA,
+.page_pog62O,
+.wrapper_hbKzX7,
+.callContainer_hbKzX7,
+.root_rTsZa_,
+.videoGridWrapper_QKgWuD,
+.channelChatWrapper_hbKzX7,
+.container_FrbQJp {
   background: none;
 }
 
@@ -93,6 +101,10 @@ body {
 
 .theme-light .page__5e434, .theme-dark .page__5e434, .theme-darker .page__5e434, .theme-midnight .page__5e434 {
   border: none;
+}
+
+.key_dMUH0f {
+  border: 1.5px solid var(--primary-600-hsl);
 }
 
 .notice_c5cd6a {
@@ -310,6 +322,10 @@ body::after {
   background: var(--accC);
 }
 
+.searchFilter_tknKcK {
+  margin-right: 2px;
+}
+
 .item__971b5 {
   mask-image: none;
   -webkit-mask-image: none;
@@ -329,6 +345,15 @@ body::after {
 
 .button__80bf8:hover {
   background: var(--text-brand);
+}
+
+.searchResultsWrap_QHVbp3 {
+  background: none;
+}
+
+.searchResult_N3Anbl {
+  border: none;
+  background: var(--blurple-1);
 }
 
 .container_dca174, .spinnerContainer_d3846c {
@@ -486,6 +511,96 @@ div.app_a3002d > div > div.layers__960e4.layers__160d8 > div > div > div > div.b
   backdrop-filter: blur(var(--SL-blur));
 }
 
+.container_BkGrJJ {
+  background: none;
+}
+
+.header_BkGrJJ, .mainCard_BkGrJJ,
+.matchingPostsRow_BkGrJJ {
+  border: none;
+}
+
+.primary_F7qvhY {
+  border: none;
+}
+
+.sortDropdown_BkGrJJ, .pill_snX-u4, .tagsButton_BkGrJJ {
+  border: none;
+}
+
+[class*=theme-] .pill_snX-u4.selected_snX-u4, .pill_snX-u4.selected_snX-u4:not(.disabled_snX-u4):hover {
+  background: var(--blurple-1);
+  border: 1.5px solid var(--blurple-1);
+  color: var(--text-brand);
+}
+
+.tagsButton_BkGrJJ:hover .countContainer_BkGrJJ {
+  background: var(--text-default);
+}
+.tagsButton_BkGrJJ:hover .countText_BkGrJJ {
+  color: var(--text-brand);
+}
+
+.container_medo7F {
+  background: none;
+}
+
+.groupLabel_M3qk4j {
+  color: var(--text-default);
+}
+
+.colorDefault_M3qk4j {
+  border: none;
+}
+
+.item_M3qk4j:hover,
+.colorDefault_M3qk4j.focused_M3qk4j {
+  background: var(--accD);
+}
+
+.outerRadioBase_oJuRbG {
+  fill: var(--blurple-1);
+  stroke: none;
+}
+
+.separator_M3qk4j {
+  border: 1px solid var(--blurple-1);
+}
+
+.container_r0937z {
+  border: none;
+  backdrop-filter: blur(var(--SL-blur));
+}
+
+.container_x1LvFB:hover {
+  background: var(--accD);
+}
+
+.header_x1LvFB {
+  --text-muted: var($accA);
+}
+
+.bodyMedia_x1LvFB, .contentPreview_x1LvFB {
+  border: none;
+}
+
+.tags_nLtnFF .tagPill_x1LvFB, .tags_nLtnFF .pill_snX-u4 {
+  backdrop-filter: blur(var(--SL-blur));
+}
+
+.reaction_UNkajC {
+  background: var(--primary-600-hsl);
+}
+.reaction_UNkajC.reactionMe_UNkajC {
+  background: var(--blurple-1);
+  border: 1.5px solid var(--blurple-1);
+}
+
+.container_HeWz1C, .header_HeWz1C {
+  background: var(--blurple-1);
+  backdrop-filter: blur(var(--SL-blur));
+}
+
 .interactive:hover {
   color: var(--background-dark-base);
 }
@@ -543,7 +658,7 @@ i saw it somewhere on dc but i cant find it anymore
 
 .upload_aa605f {
   background: none;
-  backdrop-filter: blur(var(--SL-blur)); /*need to fix*/
+  backdrop-filter: blur(var(--SL-blur));
 }
 
 .mediaContainer__41ea0 > div:not([aria-expanded=false]) > div {
@@ -721,12 +836,13 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   padding-bottom: unset;
 }
 
-.scroller_ysO7Gy:after {
+.scroller_ysO7Gy:after { /* ty @loimabean from jamiep server for content :3 */
   color: color-mix(in srgb, var(--text-default), transparent 99.1%);
   background: none;
   white-space: pre-wrap;
   font-family: var(--SL-code);
-  content: "By June :3\a 123456\aI <3 Teto 0401\a cool mc shader\ahttps://modrin\ath.com/shader/\apaintbound\aJamie Paige ma\akes cool music\a Cadmium Colors";
+  content: "jamie paige is mid af\a\athe p in jamiep\astands for play\aunbeatable\a bobot transgedner\a\aTrans Rights\ar Human Rights\a\a By June :3\a 123456\aI <3 Teto 0401\a cool mc shader\ahttps://modrin\ath.com/shader/\apaintbound\aJamie Paige ma\akes cool music\a Cadmium Colors";
+  cursor: help;
 }
 
 .header_f37cb1 {
@@ -830,7 +946,8 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   background: none;
   white-space: pre-wrap;
   font-family: var(--SL-code);
-  content: "By\aJune:3\a 123456\aI <3\aTeto:3\a>~<\anyaa~~\ameow\amrrp\aฅ^•ﻌ•^ฅ";
+  content: "miku\ain ur\awifi\a\atrans\arights\a are\ahuman\arights\a\a By\aJune:3\a 123456\aI <3\aTeto:3\a>~<\anyaa~~\ameow\amrrp\aฅ^•ﻌ•^ฅ";
+  cursor: help;
 }
 
 .wrapper__6e9f8.selected__6e9f8 .childWrapper__6e9f8, .wrapper__6e9f8:hover .childWrapper__6e9f8 {
@@ -1154,6 +1271,7 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   --icon-feedback-warning: var(--SL-accentCol);
   --control-brand-foreground: var(--SL-accentCol);
   --interactive-background-hover: var(--SL-accentCol);
+  --reaction-text-reacted-default: var(--SL-accentCol);
   --control-primary-background-hover: var(--SL-accentCol);
   --control-primary-background-default: var(--SL-accentCol);
   --control-secondary-background-hover: var(--SL-accentCol);
@@ -1178,6 +1296,7 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   --gradient-progress-pill-background: var(--SL-accentB);
   --control-secondary-background-default: var(--SL-accentB);
   --accC: var(--SL-accentC);
+  --accD: var(--SL-accentD);
   --mention-foreground: var(--SL-mentionCol);
   --mention-background: var(--SL-mentionColBg);
   --message-mentioned-background-hover: var(--SL-mentionColBg);
@@ -1188,6 +1307,7 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   --text-subtle: var(--SL-txtCol);
   --text-strong: var(--SL-txtCol);
   --text-default: var(--SL-txtCol);
+  --interactive-text-active: var(--SL-txtCol);
   --interactive-text-default: var(--SL-txtCol);
   --control-primary-text-default: var(--SL-txtCol);
   --control-secondary-text-default: var(--SL-txtCol);
@@ -1212,6 +1332,7 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   --icon-feedback-warning: var(--SL-accentCol-light);
   --control-brand-foreground: var(--SL-accentCol-light);
   --interactive-background-hover: var(--SL-accentCol-light);
+  --reaction-text-reacted-default: var(--SL-accentCol-light);
   --control-primary-background-hover: var(--SL-accentCol-light);
   --control-primary-background-default: var(--SL-accentCol-light);
   --control-secondary-background-hover: var(--SL-accentCol-light);
@@ -1238,6 +1359,7 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   --gradient-progress-pill-background: var(--SL-accentB-light);
   --control-secondary-background-default: var(--SL-accentB-light);
   --accC: var(--SL-accentC-light);
+  --accD: var(--SL-accentD-light);
   --mention-foreground: var(--SL-mentionCol-light);
   --mention-background: var(--SL-mentionColBg-light);
   --message-mentioned-background-hover: var(--SL-mentionColBg-light);
@@ -1248,6 +1370,7 @@ div[data-popout-animating=false] > #emoji-picker-tab-panel {
   --text-subtle: var(--SL-txtCol-light);
   --text-strong: var(--SL-txtCol-light);
   --text-default: var(--SL-txtCol-light);
+  --interactive-text-active: var(--SL-txtCol-light);
   --interactive-text-default: var(--SL-txtCol-light);
   --control-primary-text-default: var(--SL-txtCol-light);
   --control-secondary-text-default: var(--SL-txtCol-light);
