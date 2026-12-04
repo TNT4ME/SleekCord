@@ -1,7 +1,7 @@
 @use '../var' as *;
 
 .container_uTMZTY { //bg
-	backdrop-filter: blur(var($blur));
+    backdrop-filter: blur(var($blur));
 }
 
 .box_0JZW4Z {border: none;} //fg
@@ -9,4 +9,16 @@
 .channelHeader_8ZcKCk {
     background: var($accC);
     border: none;
+}
+
+@container style(--transparency-tweaks: on) {
+  .container_uTMZTY {
+      backdrop-filter: none;
+      background: var($main);
+  }
+  .channelHeader_8ZcKCk {
+      border-radius: var(--radius-md);
+      background: var($accA);
+      backdrop-filter: blur(var($blur));
+  }
 }

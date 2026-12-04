@@ -3,8 +3,20 @@
 //bg
 .outer_P1YEjQ {
     border: none;
-    background: var($profile);
+    // background: var($profile);
     backdrop-filter: blur(var($blur));
+}
+//nitro profiles
+.outer_P1YEjQ.custom-user-profile-theme {
+  --profile-trans: 60%;
+  --profile-prime-trans: color-mix(var(--profile-gradient-primary-color), transparent var(--profile-trans));
+  --profile-sec-trans: color-mix(var(--profile-gradient-secondary-color), transparent var(--profile-trans));
+  --profile-gradient-overlay-color: #0007 !important;
+
+  background: linear-gradient(
+        var(--profile-prime-trans) var(--custom-user-profile-banner-height),
+        var(--profile-sec-trans) calc(100% - var(--custom-user-profile-footer-height))
+    );
 }
 
 //banner buttons

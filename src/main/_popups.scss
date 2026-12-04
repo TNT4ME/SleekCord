@@ -4,6 +4,10 @@
     border: none;
     backdrop-filter: blur(var($blur));
 }
+@container style(--transparency-tweaks: on) {
+    backdrop-filter: none;
+    background: var($main);
+}
 //
 // //----------------new server tag----------------//
 // .popover_d6f39b,
