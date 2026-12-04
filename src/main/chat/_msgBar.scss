@@ -10,7 +10,7 @@
 .channelTextArea_2x8-Qn {border: none;}
 
 //edit msg
-.operations_h_zE4S > a {color: var(--SL-accentCol);}
+.operations_h_zE4S > a {color: var($acc);}
 
 //FIX: chat behind bar
 .scroller_8AE1Qq {bottom: 24px;}
@@ -18,6 +18,9 @@
 
 //FIX: bottom gap
 .form_z_gUBg {bottom: var(--space-xs);}
+
+//reply
+.stackedBars_2x8-Qn:not(:last-child) {border: none;}
 
 /*Cool glow border
 thanks to someone for the idea
@@ -70,43 +73,3 @@ i saw it somewhere on dc but i cant find it anymore
 
 //emoji picker :shiggy:
 .autocomplete__13533 {backdrop-filter: blur(var($blur));}
-
-//------------------------------------gif, sticker, :emoji: menus------------------------------------//
-.contentWrapper__08434,
-div[data-popout-animating=false] > #emoji-picker-tab-panel {
-    backdrop-filter: blur(var($blur));
-}
-
-.container_fed6d3, .header_fed6d3, .header__8ef02,
-.wrapper__14245, .wrapper__4106a, .inspector_aeaaeb,
-.stickerInspected_c6367b .inspectedIndicator_c6367b,
-.wrapper_c0e32c, .wrapper_c0e32c.isBurstReactionPicker_c0e32c,
-.header_c0e32c, .emojiPicker_c0e32c, .wrapper__4e6ce {
-    border: none;
-    background: none;
-}
-
-//emoji picker in quick bar
-.fade_faf9c0.didRender_faf9c0 > .wrapper_c0e32c {
-    background: var($accA);
-}
-
-//hov
-.categoryFade_d02962:hover, .result__2dc39:hover {
-    border: none;
-    box-shadow: none;
-}
-
-.standardStickerShortcut__3ad28, .unicodeShortcut_b9ee0c {
-    border: none;
-    color: var($txt);
-}
-
-//hov
-.emojiItem_fc7141.emojiItemSelected_fc7141  {
-    transition: 0.2s;
-    box-shadow: none;
-}
-
-.stickerCategoryGenericSelected__3ad28, .categoryItemDefaultCategorySelected_b9ee0c {background: none;}
-//---------------------------------------------------------------------------------------------------//

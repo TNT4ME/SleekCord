@@ -94,7 +94,14 @@ body {background: color-mix(in oklab, var($main) var($opa), transparent);}
 .videoGridWrapper_QKgWuD,
 
 .channelChatWrapper_hbKzX7, //vc chat
-.container_FrbQJp{
+.container_FrbQJp,
+
+.layer_Fd0FEH, //guild settings
+.standardSidebarView_jnk11m,
+.sidebarRegion_jnk11m,
+.sidebarRegionScroller_jnk11m,
+.contentRegion_jnk11m,
+.contentRegionScroller_jnk11m {
     background: none;
 }
 

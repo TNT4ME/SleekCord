@@ -69,7 +69,13 @@ body {
 .root_rTsZa_,
 .videoGridWrapper_QKgWuD,
 .channelChatWrapper_hbKzX7,
-.container_FrbQJp {
+.container_FrbQJp,
+.layer_Fd0FEH,
+.standardSidebarView_jnk11m,
+.sidebarRegion_jnk11m,
+.sidebarRegionScroller_jnk11m,
+.contentRegion_jnk11m,
+.contentRegionScroller_jnk11m {
   background: none;
 }
 
@@ -422,6 +428,19 @@ div.app_a3002d > div > div.layers__960e4.layers__160d8 > div > div > div > div.b
   backdrop-filter: blur(var(--SL-blur));
 }
 
+.contentWrapper_58b0l2 {
+  border: none;
+  backdrop-filter: blur(var(--SL-blur));
+}
+
+.wrapper_kSdzCr,
+.inspector_1bDrGE,
+.wrapper_6AvvhR,
+.unicodeShortcut_ufks4w {
+  border: none;
+  background: none;
+}
+
 .container__133bf {
   border: none;
 }
@@ -623,7 +642,7 @@ div.app_a3002d > div > div.layers__960e4.layers__160d8 > div > div > div > div.b
 }
 
 .operations_h_zE4S > a {
-  color: var(--SL-accentCol);
+  color: var(--text-brand);
 }
 
 .scroller_8AE1Qq {
@@ -636,6 +655,10 @@ div.app_a3002d > div > div.layers__960e4.layers__160d8 > div > div > div > div.b
 
 .form_z_gUBg {
   bottom: var(--space-xs);
+}
+
+.stackedBars_2x8-Qn:not(:last-child) {
+  border: none;
 }
 
 /*Cool glow border
@@ -689,43 +712,6 @@ i saw it somewhere on dc but i cant find it anymore
 
 .autocomplete__13533 {
   backdrop-filter: blur(var(--SL-blur));
-}
-
-.contentWrapper__08434,
-div[data-popout-animating=false] > #emoji-picker-tab-panel {
-  backdrop-filter: blur(var(--SL-blur));
-}
-
-.container_fed6d3, .header_fed6d3, .header__8ef02,
-.wrapper__14245, .wrapper__4106a, .inspector_aeaaeb,
-.stickerInspected_c6367b .inspectedIndicator_c6367b,
-.wrapper_c0e32c, .wrapper_c0e32c.isBurstReactionPicker_c0e32c,
-.header_c0e32c, .emojiPicker_c0e32c, .wrapper__4e6ce {
-  border: none;
-  background: none;
-}
-
-.fade_faf9c0.didRender_faf9c0 > .wrapper_c0e32c {
-  background: var(--blurple-1);
-}
-
-.categoryFade_d02962:hover, .result__2dc39:hover {
-  border: none;
-  box-shadow: none;
-}
-
-.standardStickerShortcut__3ad28, .unicodeShortcut_b9ee0c {
-  border: none;
-  color: var(--text-default);
-}
-
-.emojiItem_fc7141.emojiItemSelected_fc7141 {
-  transition: 0.2s;
-  box-shadow: none;
-}
-
-.stickerCategoryGenericSelected__3ad28, .categoryItemDefaultCategorySelected_b9ee0c {
-  background: none;
 }
 
 .newMessagesBar_j9Vvzj {
