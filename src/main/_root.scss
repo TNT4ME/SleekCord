@@ -1,5 +1,5 @@
-// var isn't working??
-@use '../var' as *;
+// var isn"t working??
+@use "../var" as *;
 
 ::selection {
     background: var($acc);
@@ -31,8 +31,8 @@
 //defaults
 :root {
     --SL-opacity: 100%;
-    --SL-font: 'Nunito';
-    --SL-code: 'Jetbrains Mono', monospace;
+    --SL-font: "Nunito";
+    --SL-code: "Jetbrains Mono", monospace;
 
     --SL-mainCol: #000;
     --SL-secCol: #0c0c0c;
@@ -54,7 +54,7 @@
 
     --SL-msgBar: color-mix(in oklab, var(--SL-mainCol), white 25%);
 
-    --SL-backgroundImg: url('https://raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png');
+    --SL-backgroundImg: url("https://raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png");
     --SL-imgBlur: 0px;
     --SL-imgOpacity: 0%;
 

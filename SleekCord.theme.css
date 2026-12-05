@@ -1,7 +1,7 @@
 /**
  * @name Sleekcord
  * @author TNT4ME
- * @description A pitch black theme that's sleek and modern in every way.
+ * @description A pitch black theme that"s sleek and modern in every way.
  * @version 4.2.1
  * @invite G2YfSm3Md4
  * @authorId 790463558625918999
@@ -13,20 +13,20 @@ LICENSE
 * https://github.com/TNT4ME/SleekCord/blob/main/LICENSE
 */
 
-@import url('https://tnt4me.github.io/SleekCord/dist/import.css');
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital@0;1&family=Nunito:ital@0;1&display=swap');
+@import url("https://tnt4me.github.io/SleekCord/dist/import.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital@0;1&family=Nunito:ital@0;1&display=swap");
 
 /*easter eggs*/
-@import url('https://tnt4me.github.io/SleekCord/dist/easterEggs.css');/**/
+@import url("https://tnt4me.github.io/SleekCord/dist/easterEggs.css");/**/
 
 /*Plugin support*/
-@import url('https://tnt4me.github.io/SleekCord/dist/plugins/vencord/SpotifyControls.css');
+@import url("https://tnt4me.github.io/SleekCord/dist/plugins/vencord/SpotifyControls.css");
 /*-------------*/
 
 /*
 Note for MacOS (Vencord)
 
-To enable background transparency in MacOS, go to 'Settings > Vencord > Window Vibrancy Style' and set it to one of the following:
+To enable background transparency in MacOS, go to "Settings > Vencord > Window Vibrancy Style" and set it to one of the following:
 
 - Selection - Transparency even when unfocused but has no blur
 - HUD - No transparency when unfocused but has blur
@@ -43,7 +43,7 @@ To enable background transparency in MacOS, go to 'Settings > Vencord > Window V
     --SL-gradCol1: var(--SL-accentA); /*Gradient color | Default value: --SL-accentA*/
     --SL-gradCol2: oklch(0.8909 0.2062 191.37 / 0.3); /*Gradient color 2| Default value: oklch(0.8909 0.2062 191.37 / 0.3)*/
 
-    --SL-blur: 15px; /*Controls the blur amount of everything | Default value: 15px*/ 
+    --SL-blur: 15px; /*Controls the blur amount of everything | Default value: 15px*/
 
     --SL-spoiler: 20px; /*Spoiler blur amount | Default value: 20px*/
 
@@ -52,13 +52,13 @@ To enable background transparency in MacOS, go to 'Settings > Vencord > Window V
     --SL-mentionCol: var(--SL-accentCol); /*Mention color | Default value: --SL-accentCol*/
 
     /*Background Image | Default image: */
-    --SL-backgroundImg: url('https://raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png');
-    --SL-imgBlur: 0px; /*Background Image Blur | Default value: 0px*/ 
+    --SL-backgroundImg: url("https://raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png");
+    --SL-imgBlur: 0px; /*Background Image Blur | Default value: 0px*/
     --SL-imgOpacity: 0%; /*Background Image Opacity | 0%*/
 
     --SL-txtCol: #eee; /*Text color | Default value: #eee*/
-    --SL-font: 'Nunito'; /*Font | Default value: 'Nunito'*/
-    --SL-code: 'Jetbrains Mono', monospace; /*Code font | Default value: 'Jetbrains Mono'*/
+    --SL-font: "Nunito"; /*Font | Default value: "Nunito"*/
+    --SL-code: "Jetbrains Mono", monospace; /*Code font | Default value: "Jetbrains Mono"*/
     --SL-linkCol: oklch(0.6836 0.1563 194.769); /*Link color | Default value: oklch(0.6836 0.1563 194.769)*/
 
     --SL-icon: var(--SL-txtCol); /*Icon color | Default value: --SL-txtCol*/
