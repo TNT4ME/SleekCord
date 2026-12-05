@@ -37,7 +37,7 @@
   --SL-linkCol: oklch(0.6836 0.1563 194.769);
   --SL-icon: var(--SL-txtCol);
   --SL-msgBar: color-mix(in oklab, var(--SL-mainCol), white 25%);
-  --SL-backgroundImg: url("https://raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png");
+  --SL-backgroundImg: url("https:// raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png");
   --SL-imgBlur: 0px;
   --SL-imgOpacity: 0%;
   --SL-mainCol-light:#eff1f5;
@@ -449,14 +449,48 @@ div.app_a3002d > div > div.layers__960e4.layers__160d8 > div > div > div > div.b
   backdrop-filter: blur(var(--SL-blur));
 }
 
-.wrapper_kSdzCr,
-.inspector_1bDrGE,
-.wrapper_6AvvhR,
-.unicodeShortcut_ufks4w,
-.header_WSRqCO,
-.header_-sZhZn {
+.wrapper_kSdzCr, .inspector_1bDrGE,
+.wrapper_6AvvhR, .unicodeShortcut_ufks4w,
+.header_WSRqCO, .header_-sZhZn,
+.container_rfDq2B, .header_rfDq2B {
   border: none;
   background: none;
+}
+
+.wrapper_UcGqzv {
+  border: none;
+}
+
+.selectDropdown_vWC4bk,
+teto {
+  backdrop-filter: blur(var(--SL-blur));
+  border: none;
+}
+
+.categoryFade_d2GpC2:hover {
+  border: 1.5px solid var(--text-brand);
+}
+
+.result_H8nOze:hover {
+  box-shadow: none;
+}
+.result_H8nOze:after {
+  top: 0px;
+  bottom: 0px;
+  inset-inline: 0px;
+}
+
+.wrapper_-sZhZn {
+  backdrop-filter: blur(var(--SL-blur));
+}
+
+.header_-sZhZn {
+  background: var(--blurple-1);
+  margin: 0;
+}
+
+.emojiPicker_-sZhZn {
+  box-shadow: none;
 }
 
 .container__133bf {
@@ -714,6 +748,10 @@ i saw it somewhere on dc but i cant find it anymore
   color: var(--text-brand) !important;
 }
 
+.autocomplete_CAMiwx {
+  backdrop-filter: blur(var(--SL-blur));
+}
+
 .bottomBar__0f481 {
   border: none;
   border-radius: 8px;
@@ -845,7 +883,7 @@ i saw it somewhere on dc but i cant find it anymore
   background: none;
   white-space: pre-wrap;
   font-family: var(--SL-code);
-  content: "jamie paige is mid af\a\athe p in jamiep\astands for play\aunbeatable\a bobot transgedner\a\aTrans Rights\ar Human Rights\a\a By June :3\a 123456\aI <3 Teto 0401\a cool mc shader\ahttps://modrin\ath.com/shader/\apaintbound\aJamie Paige ma\akes cool music\a Cadmium Colors";
+  content: "jamie paige is mid af\a\athe p in jamiep\astands for play\aunbeatable\a bobot transgedner\a\aTrans Rights\ar Human Rights\a\a By June :3\a 123456\aI <3 Teto 0401\a cool mc shader\ahttps:// modrin\ath.com/shader/\apaintbound\aJamie Paige ma\akes cool music\a Cadmium Colors";
   cursor: help;
 }
 

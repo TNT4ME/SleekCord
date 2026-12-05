@@ -4,12 +4,10 @@
     border: none;
     backdrop-filter: blur(var($blur));
 }
-.wrapper_kSdzCr,
-.inspector_1bDrGE,
-.wrapper_6AvvhR,
-.unicodeShortcut_ufks4w,
-.header_WSRqCO,
-.header_-sZhZn {
+.wrapper_kSdzCr, .inspector_1bDrGE,
+.wrapper_6AvvhR, .unicodeShortcut_ufks4w,
+.header_WSRqCO, .header_-sZhZn,
+.container_rfDq2B, .header_rfDq2B {
     border: none;
     background: none;
 }
@@ -17,4 +15,36 @@
 // search bar
 .wrapper_UcGqzv {
     border: none;
+}
+
+// gif provider dropdown
+.selectDropdown_vWC4bk,
+teto {
+    backdrop-filter: blur(var($blur));
+    border: none;
+}
+
+// gif hover
+.categoryFade_d2GpC2:hover {
+    border: 1.5px solid var($acc);
+}
+.result_H8nOze {
+    &:hover {box-shadow: none;}
+    &:after {
+        top: 0px;
+        bottom: 0px;
+        inset-inline: 0px;
+    }
+}
+
+// react menu
+.wrapper_-sZhZn {
+    backdrop-filter: blur(var($blur));
+}
+.header_-sZhZn {
+    background: var($accA);
+    margin: 0;
+}
+.emojiPicker_-sZhZn {
+    box-shadow: none;
 }
