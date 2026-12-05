@@ -1,29 +1,29 @@
 @use "../../var" as *;
 
-//toggles
+// toggles
 .switchIndicator_a28278 {background: var($acc) !important;}
 
 
 //----------------My Account----------------//
-// - - - - - - Profile Preview - - - - - - //
-//border
+//- - - - - - Profile Preview - - - - - - //
+// border
 .accountProfileCard_a27e58 {
 	background: none;
 	border: 2px solid var($acc);
 }
 
-//bg
+// bg
 .background_a27e58 {background: var($accA);}
 .fieldList_a27e58, .badgeList_a27e58 {background: none;}
 
-//Reveal
+// Reveal
 .primary__7a01b {color: var($acc);}
-// - - - - - - - - - - - - - - - - - - - - //
+//- - - - - - - - - - - - - - - - - - - - //
 
-//remove buttons
+// remove buttons
 .critical-secondary_a22cb0 {border: none;}
 
-//2FA menu
+// 2FA menu
 .footer__49fc1 {background: none;}
 //------------------------------------------//
 
@@ -35,7 +35,7 @@
 }
 .header__5cea9 {border-radius: var(--radius-sm) var(--radius-sm) 0 0;}
 
-//icons
+// icons
 .iconContainer__5cea9 > svg > path {fill: var($acc);}
 //------------------------------------------------------------------//
 

@@ -6,29 +6,29 @@
 }
 
 .container_H5ozaj {
-    padding-bottom: unset; //removes the most annoying box in history, the one behind profile wiget thingy
+    padding-bottom: unset; // removes the most annoying box in history, the one behind profile wiget thingy
 }
 .scroller_ysO7Gy:after { /* ty @loimabean from jamiep server for content :3 */
     color: color-mix(in srgb, var($txt), transparent 99.1%);
     background: none;
     white-space: pre-wrap;
     font-family: var($code);
-    content: "jamie paige is mid af\00000a\00000athe p in jamiep\00000astands for play\00000aunbeatable\00000abobot transgedner\00000a\00000aTrans Rights\00000ar Human Rights\00000a\00000aBy June :3\00000a123456\00000aI <3 Teto 0401\00000acool mc shader\00000ahttps://modrin\00000ath.com/shader/\00000apaintbound\00000aJamie Paige ma\00000akes cool music\00000aCadmium Colors";
+    content: "jamie paige is mid af\00000a\00000athe p in jamiep\00000astands for play\00000aunbeatable\00000abobot transgedner\00000a\00000aTrans Rights\00000ar Human Rights\00000a\00000aBy June :3\00000a123456\00000aI <3 Teto 0401\00000acool mc shader\00000ahttps:// modrin\00000ath.com/shader/\00000apaintbound\00000aJamie Paige ma\00000akes cool music\00000aCadmium Colors";
     cursor: help;
 }
 
-//Server title
+// Server title
 .header_f37cb1 {border: none;}
 
 .visual-refresh .sidebarList__5e434 {border: none;}
 
 .visual-refresh .sidebar__5e434:after {background: none;}
 
-//Channel collapse
+// Channel collapse
 .container__13cf1, .icon__29444 {color: var($txt);}
 
 //--------------------channel sel & hov--------------------//
-//hov
+// hov
 .wrapper_TNyK-N {
     &:hover .link_TNyK-N {
         transition: 0.3s;
@@ -39,33 +39,33 @@
     }
 }
 
-// - - - - - - - - - - - unread - - - - - - - - - - - //
+//- - - - - - - - - - - unread - - - - - - - - - - - //
 .modeUnreadImportant_TNyK-N {
     .name_TNyK-N, &:hover .name_TNyK-N,
     .icon_TNyK-N, &:hover .icon_TNyK-N,
     .actionIcon_c69b6d {color: var($acc) !important;}
 }
 
-//dot
+// dot
 .unreadImportant_TNyK-N {background: var($acc)};
-// - - - - - - - - - - - - -- - - - - - - - - - - - - //
+//- - - - - - - - - - - - -- - - - - - - - - - - - - //
 
-.modeSelected_TNyK-N { //sel
+.modeSelected_TNyK-N { // sel
     .link_TNyK-N {color: var($txt);}
     .link_TNyK-N:hover {color: var($txt); transition: 0.3s;}
 
-    //dot
+    // dot
     .unreadImportant_TNyK-N {background: var($txt)};
 }
 //---------------------------------------------------------//
 
-//New Unreads
+// New Unreads
 .bar_t1P8Sn {
     border: none;
     backdrop-filter: blur(var($blur));
 }
 
-//vc counter
+// vc counter
 .wrapper_QQRrAh {
     background: var($accA);
     border: 1.5px solid var($accA);
@@ -74,7 +74,7 @@
     background: none;
 }
 
-//show all
+// show all
 .secondary_F7qvhY {
     border: none;
 }

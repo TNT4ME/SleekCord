@@ -10,7 +10,7 @@
     background: var($accA);
 }
 
-//Plugins
+// Plugins
 .vc-card-warning {border: 1.5px solid var(--icon-status-idle);}
 .popout_a16aea {
     border: none;
@@ -24,7 +24,7 @@
 .vc-settings-modal-link-icon {border: none;}
 .vc-plugins-info-icon:not(:hover, :focus) {color: var($accC);}
 
-//Switches
+// Switches
 .vc-switch-container {background: var($accC);}
 .vc-switch-checked {background: var($acc);}
 .vc-switch-slider > svg path {--primary-400: var($accC);}

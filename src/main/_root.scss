@@ -28,7 +28,7 @@
 
 }
 
-//defaults
+// defaults
 :root {
     --SL-opacity: 100%;
     --SL-font: "Nunito";
@@ -54,7 +54,7 @@
 
     --SL-msgBar: color-mix(in oklab, var(--SL-mainCol), white 25%);
 
-    --SL-backgroundImg: url("https://raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png");
+    --SL-backgroundImg: url("https:// raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png");
     --SL-imgBlur: 0px;
     --SL-imgOpacity: 0%;
 
@@ -73,30 +73,30 @@
     --SL-msgBar-light: color-mix(in oklab, var(--SL-mainCol-light), black 25%);
 }
 
-//transparency stuff
+// transparency stuff
 body {background: color-mix(in oklab, var($main) var($opa), transparent);}
 
-.appMount_gEkNtR, //base
+.appMount_gEkNtR, // base
 .app_QbT-Jy,
 .bg_Fd0FEH,
 
-.chat_z_gUBg, //chat area
+.chat_z_gUBg, // chat area
 .chatContent_z_gUBg,
 .wrapper_gFyPwI, .wrapper_oITdBA,
 
-.tabBody_zrUwGA, //active now
+.tabBody_zrUwGA, // active now
 .nowPlayingColumn_zrUwGA,
 
-.page_pog62O, //vc
+.page_pog62O, // vc
 .wrapper_hbKzX7,
 .callContainer_hbKzX7,
 .root_rTsZa_,
 .videoGridWrapper_QKgWuD,
 
-.channelChatWrapper_hbKzX7, //vc chat
+.channelChatWrapper_hbKzX7, // vc chat
 .container_FrbQJp,
 
-.layer_Fd0FEH, //guild settings
+.layer_Fd0FEH, // guild settings
 .standardSidebarView_jnk11m,
 .sidebarRegion_jnk11m,
 .sidebarRegionScroller_jnk11m,
@@ -137,20 +137,20 @@ body {background: color-mix(in oklab, var($main) var($opa), transparent);}
     }
 }
 
-//shortcut key previews
+// shortcut key previews
 .key_dMUH0f {border: 1.5px solid var($accB);}
 
-//Server join preview
+// Server join preview
 .notice_c5cd6a {background: var($accC);}
 .button_c5cd6a:hover {background: var($acc);}
 
-//Code block
+// Code block
 .markup__75297 code {
     background: var($accB);
     border-width: 1.5px;
 }
 
-//bg img
+// bg img
 body::after {
     content: "";
     inset: 0;

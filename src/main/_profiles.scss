@@ -1,12 +1,12 @@
 @use "../var" as *;
 
-//bg
+// bg
 .outer_P1YEjQ {
     border: none;
     // background: var($profile);
     backdrop-filter: blur(var($blur));
 }
-//nitro profiles
+// nitro profiles
 .outer_P1YEjQ.custom-user-profile-theme {
   --profile-trans: 60%;
   --profile-prime-trans: color-mix(var(--profile-gradient-primary-color), transparent var(--profile-trans));
@@ -19,7 +19,7 @@
     );
 }
 
-//banner buttons
+// banner buttons
 .bannerButton_C4gRrZ {
     border: none;
     &:hover, &:active {
@@ -27,24 +27,24 @@
     }
 }
 
-//server tags, etc
+// server tags, etc
 .guildTagPill_C2XpHA.guildTagPill_C2XpHA,
 .managed_IqWmhA:before {
     border: none;
 }
 
-//game collection and activity
+// game collection and activity
 .breadcrumb_s6-upr:hover .innerContainer_s6-upr,
 .clickableContainer_Bu4Al8:hover > .card_Bu4Al8 {
     background: var($accA);
 }
 
-//pvt profile
+// pvt profile
 :where(.overlay_P1YEjQ) {
     background: var($accA);
 }
 
-//roles
+// roles
 .role_xL50-d, .vc-permviewer-role-button {
     border: none;
     color: var($txt);
@@ -56,14 +56,14 @@
     background: var($accA);
 }
 
-//msg box
+// msg box
 .inlineContainer_2x8-Qn {border: none;}
 
-//edit profile, etc
+// edit profile, etc
 .menuItemInner_nitlyF:hover {background: var($accA);}
 
 
-// - full profile - //
+//- full profile - //
 .profile_s3DB6Y {
     border: none;
     outline: none;
@@ -72,7 +72,7 @@
     border: none;
 }
 
-//profile edit tab
+// profile edit tab
 .panel_BfN7RR {
     border: none;
     border-right: 1.5px solid var($accC);
@@ -84,19 +84,19 @@
     backdrop-filter: blur(var($blur));
 }
 
-//connections
+// connections
 .platformIconContainer_O2KI4e {
     border: none;
     background: var($accA);
 }
 
-//add note
+// add note
 .container_CJLDJI:not([data-disabled=true],[data-read-only=true]):hover {
     outline: none;
 }
 
 
-//games
+// games
 .container_FNEkcu {
     border: none;
     background: var($accA);
@@ -112,7 +112,7 @@
 	background: var($accB);
 }
 
-//add menu
+// add menu
 .gameSearchCombobox__36be8 {
 	border: none;
 	backdrop-filter: blur(var($blur));

@@ -172,7 +172,8 @@ body::after {
     backdrop-filter: blur(var(--SL-blur));
   }
 }
-.container_86es0b, .members_86es0b {
+.container_86es0b, .members_86es0b,
+.container_UPjGEs {
   background: none;
 }
 
@@ -185,14 +186,6 @@ body::after {
   background: var(--text-default);
   color: var(--text-brand);
   fill: var(--text-brand);
-}
-
-.content_f75fb0 > div {
-  border: none;
-}
-
-.members_c8ffbb {
-  background: none;
 }
 
 .menu_M3qk4j {
@@ -459,7 +452,9 @@ div.app_a3002d > div > div.layers__960e4.layers__160d8 > div > div > div > div.b
 .wrapper_kSdzCr,
 .inspector_1bDrGE,
 .wrapper_6AvvhR,
-.unicodeShortcut_ufks4w {
+.unicodeShortcut_ufks4w,
+.header_WSRqCO,
+.header_-sZhZn {
   border: none;
   background: none;
 }

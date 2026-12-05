@@ -5,7 +5,7 @@
 	background: var($accC);
 }
 
-//main bg
+// main bg
 .container__8a031 {
 	border: none;
 	background: var($accA);
@@ -13,16 +13,16 @@
 }
 
 //--------------------------left--------------------------//
-//ugly grad below search
+// ugly grad below search
 .fixedContent__409aa:after{content: none;}
 
-//section lines
+// section lines
 .section__409aa {border-bottom: 2px solid var($acc);}
 
-//txt
+// txt
 .label__409aa, .item_caf372 {color: var($txt) !important;}
 
-//sel/hov
+// sel/hov
 .item_caf372.active_caf372,
 .item_caf372:hover {
 	background: var($accB);
@@ -31,11 +31,11 @@
 //--------------------------------------------------------//
 
 //--------------right--------------//
-.content_e9e3ed { //bg
+.content_e9e3ed { // bg
 	background: none;
 	border-left: 2px solid var($acc);
 }
-.contentHeader_e9e3ed { //top
+.contentHeader_e9e3ed { // top
 	border: none;
 	background: none;
 }

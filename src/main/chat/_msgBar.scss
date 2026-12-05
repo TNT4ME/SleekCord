@@ -9,17 +9,17 @@
 }
 .channelTextArea_2x8-Qn {border: none;}
 
-//edit msg
+// edit msg
 .operations_h_zE4S > a {color: var($acc);}
 
-//FIX: chat behind bar
+// FIX: chat behind bar
 .scroller_8AE1Qq {bottom: 24px;}
 .scrollerSpacer_8AE1Qq {height: 24px;}
 
-//FIX: bottom gap
+// FIX: bottom gap
 .form_z_gUBg {bottom: var(--space-xs);}
 
-//reply
+// reply
 .stackedBars_2x8-Qn:not(:last-child) {border: none;}
 
 /*Cool glow border
@@ -31,11 +31,11 @@ i saw it somewhere on dc but i cant find it anymore
     0px 0px 5px color-mix(in oklch, var($acc) 80%, transparent);
 }*/
 
-//Placeholder text
+// Placeholder text
 .placeholder_SHcSVi {color: var($accC)}
-//------------------------------------------------------------------------//z
+//------------------------------------------------------------------------// z
 
-//useless gradient bar
+// useless gradient bar
 .chatGradient_8AE1Qq,
 .chatTypingGradientAtBottom_8AE1Qq,
 .chatTypingGradientNotAtBottom_8AE1Qq {
@@ -45,15 +45,15 @@ i saw it somewhere on dc but i cant find it anymore
 //---------------------------------file upload---------------------------------//
 .upload_aa605f {
     background: none;
-    backdrop-filter: blur(var($blur)); //FIXME
+    backdrop-filter: blur(var($blur)); // FIXME
 }
 
 .mediaContainer__41ea0 > div:not([aria-expanded=false]) > div {background: none;}
 
-//reply
+// reply
 .stackedBars_z_gUBg:not(:last-child) {border: none;}
 
-//ping on/off
+// ping on/off
 .mentionButton__841c8 {color: var($acc) !important;}
 //-----------------------------------------------------------------------------//
 
@@ -65,11 +65,11 @@ i saw it somewhere on dc but i cant find it anymore
     backdrop-filter: blur(var($blur));
 }
 
-//button
+// button
 .primary_a22cb0, .primary_a22cb0:hover {border: none;}
 //---------------------------------------------------//
 
 .createThreadButton__841c8 {color: var($acc) !important;}
 
-//emoji picker :shiggy:
+// emoji picker :shiggy:
 .autocomplete__13533 {backdrop-filter: blur(var($blur));}

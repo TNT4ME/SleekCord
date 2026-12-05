@@ -2,13 +2,13 @@
 
 .container__133bf {border: none;}
 
-//Find or start convo
+// Find or start convo
 .searchBar_e6b769 {
     background: none;
     border: none;
 }
 
-//Below ^^
+// Below ^^
 .interactive_f88cfd {
     &:focus-visible,
     &:has(:focus-visible) {
@@ -17,10 +17,10 @@
 }
 .linkButton__972a0:hover .linkButtonIcon__972a0 {color: var($txt);}
 
-//Search Bar
+// Search Bar
 .wrapper_a45028 {border: none;}
 
-//Above ^^
+// Above ^^
 .tabBar__133bf .addFriend__133bf.addFriend__133bf.addFriend__133bf {
     color: var($acc);
     background: var($accA);
@@ -30,21 +30,21 @@
         background: var($acc);
     }
 }
-.addFriendInputWrapper__72ba7 {border: none;} //add friend user
-.container_a14595 { //explore servers
+.addFriendInputWrapper__72ba7 {border: none;} // add friend user
+.container_a14595 { // explore servers
     border: none;
     background: var($accA);
 }
 
-//Active Now
+// Active Now
 .nowPlayingColumn__133bf {background: none;}
 .scroller__7d20c, .wrapper__00943, .section__00943 {border: none;}
 
-//Online
+// Online
 .actionButton_f8fa06 {
     &.highlight_f8fa06, & {background: var($accA);}
     &:hover {background: var($acc);}
 }
 
-//in add friend button
+// in add friend button
 .header__94b08 {border: none;}

@@ -3,19 +3,19 @@
 .floating-window-content,
 #bd-editor-panel,
 .floating-window #bd-editor-controls,
-.floating-window-titlebar, //custom css editor
+.floating-window-titlebar, // custom css editor
 .monaco-editor:not(.rename-box),
-.monaco-editor-background, //bg
-.monaco-editor .margin, //numbers
-.monaco-editor .sticky-widget //current parent
+.monaco-editor-background, // bg
+.monaco-editor .margin, // numbers
+.monaco-editor .sticky-widget // current parent
 {background: none;}
 
-#floating-editor-window { //bg
+#floating-editor-window { // bg
 	background: var($accA);
 	backdrop-filter: blur(var($blur));
 }
 
-//Live Update
+// Live Update
 .bd-switch input:checked + .bd-switch-body {
 	--switch-color: var(--SL-accentCol);
 }
