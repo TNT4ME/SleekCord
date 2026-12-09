@@ -3,6 +3,7 @@
 .panels_pog62O {
     border: none;
     backdrop-filter: blur(var($blur));
+    bottom: calc(var(--custom-panels-spacing) + 8px);
 }
 .sidebar_pog62O:after {background: none;}
 

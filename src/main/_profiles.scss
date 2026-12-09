@@ -6,6 +6,12 @@
     // background: var($profile);
     backdrop-filter: blur(var($blur));
 }
+@container style(--transparency-tweaks: on) {
+    .outer_P1YEjQ {
+        background: var($main);
+        backdrop-filter: none;
+    }
+}
 // nitro profiles
 .outer_P1YEjQ.custom-user-profile-theme {
   --profile-trans: 60%;
@@ -17,6 +23,11 @@
         var(--profile-prime-trans) var(--custom-user-profile-banner-height),
         var(--profile-sec-trans) calc(100% - var(--custom-user-profile-footer-height))
     );
+}
+@container style(--transparency-tweaks: on) {
+    .outer_P1YEjQ.custom-user-profile-theme {
+        --profile-trans: 0%;
+    }
 }
 
 // banner buttons
@@ -39,7 +50,7 @@
     background: var($accA);
 }
 
-// pvt profile
+// pvt profile notice
 :where(.overlay_P1YEjQ) {
     background: var($accA);
 }
@@ -64,15 +75,44 @@
 
 
 //- full profile - //
-.profile_s3DB6Y {
-    border: none;
-    outline: none;
+:root .user-profile-modal-v2 {
+    background: none;
+}
+@container style(--transparency-tweaks: on) {
+    :root .user-profile-modal-v2 {
+        background: var($main);
+    }
 }
 .editingPanelExpanded_s3DB6Y .profileContentOuter_s3DB6Y {
     border: none;
 }
+.custom-user-profile-theme.user-profile-modal-v2 .inner_P1YEjQ { // nitro
+  --profile-trans: 60%;
+  --profile-modal-trans: color-mix(var(--profile-gradient-modal-background-color), transparent var(--profile-trans));
+  --profile-gradient-overlay-color: #0007 !important;
+
+  background: linear-gradient(
+    color-mix(in oklab, var(--profile-gradient-overlay-color) 80%, var(--profile-modal-trans)),
+    color-mix(in oklab, var(--profile-gradient-overlay-color) 20%, var(--profile-modal-trans))
+    300px
+  )
+}
+@container style(--transparency-tweaks: on) {
+    .custom-user-profile-theme.user-profile-modal-v2 .inner_P1YEjQ {
+        --profile-trans: 0%;
+    }
+}
 
 // profile edit tab
+.editingPanel_s3DB6Y.isExpanded_s3DB6Y,
+.premiumGradientBackground_kbgxEC {
+    background: none;
+}
+@container style(--transparency-tweaks: on) {
+    .editingPanel_s3DB6Y.isExpanded_s3DB6Y {
+        background: var($main);
+    }
+}
 .panel_BfN7RR {
     border: none;
     border-right: 1.5px solid var($accC);
@@ -83,20 +123,39 @@
     background: var($accA);
     backdrop-filter: blur(var($blur));
 }
+.tileInner_HhFoZE::after {box-shadow: none;}
 
-// connections
-.platformIconContainer_O2KI4e {
+// user profile
+.profile_s3DB6Y {
+    border: none;
+    outline: none;
+}
+.platformIconContainer_O2KI4e { // connections
     border: none;
     background: var($accA);
 }
-
-// add note
-.container_CJLDJI:not([data-disabled=true],[data-read-only=true]):hover {
+.container_CJLDJI:not([data-disabled=true],[data-read-only=true]):hover { // add note
     outline: none;
 }
+.custom-user-profile-theme .profile_s3DB6Y { // nitro
+  --profile-trans: 60%;
+  --profile-prime-trans: color-mix(var(--profile-gradient-primary-color), transparent var(--profile-trans));
+  --profile-sec-trans: color-mix(var(--profile-gradient-secondary-color), transparent var(--profile-trans));
+  --profile-gradient-overlay-color: transparent !important;
 
+  background: linear-gradient(
+        var(--profile-prime-trans) var(--custom-user-profile-banner-height),
+        var(--profile-sec-trans) calc(100% - var(--custom-user-profile-footer-height))
+    );
+}
+@container style(--transparency-tweaks: on) {
+    .custom-user-profile-theme .profile_s3DB6Y {
+        --profile-trans: 0%;
+        --profile-gradient-overlay-color: #0007 !important;
+    }
+}
 
-// games
+// widgets and stuff
 .container_FNEkcu {
     border: none;
     background: var($accA);
@@ -105,16 +164,11 @@
     border: none;
     background: var($accB);
 }
-
-//--------------Widgets--------------//
 .container__62dd3 {
 	border: none;
 	background: var($accB);
 }
-
-// add menu
-.gameSearchCombobox__36be8 {
+.gameSearchCombobox__36be8 { // add menu
 	border: none;
 	backdrop-filter: blur(var($blur));
 }
-//-----------------------------------//

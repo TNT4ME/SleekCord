@@ -1,5 +1,11 @@
 @use "../var" as *;
 
+.container_cbVzxY {
+    backdrop-filter: blur(var($blur));
+    border: none;
+}
+.item_lm2_KW {mask: none;}
+
 //------------Search Bar------------//
 .searchBar_c322aa {background: var($main);}
 .container__16eb0 {
@@ -23,7 +29,7 @@
 .button__80bf8 {background: var($accC);}
 .button__80bf8:hover {background: var($acc);}
 
-// search resu
+// search result
 
 .searchResultsWrap_QHVbp3 {background: none;}
 .searchResult_N3Anbl {

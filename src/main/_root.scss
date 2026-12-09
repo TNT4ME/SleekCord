@@ -105,6 +105,12 @@ body {background: color-mix(in oklab, var($main) var($opa), transparent);}
     background: none;
 }
 
+// idk where to put this
+// dims everything when popup/menu open
+.scrim_od1dl1 {
+    background: color-mix(in oklab, var($main), transparent 28%);
+}
+
 .themedBackground__74017 {
     background: color-mix(in oklab, var($msgBar) 60%, transparent);
 }
