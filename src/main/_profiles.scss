@@ -1,68 +1,174 @@
-@use '../var' as *;
+@use "../var" as *;
 
-.outer_c0bea0 { //bg
+// bg
+.outer_P1YEjQ {
     border: none;
-    background: var($profile);
+    // background: var($profile);
     backdrop-filter: blur(var($blur));
 }
-:where(.overlay_c0bea0) {
-    background: none;
-    backdrop-filter: blur(var($blur));
+@container style(--transparency-tweaks: on) {
+    .outer_P1YEjQ {
+        background: var($main);
+        backdrop-filter: none;
+    }
+}
+// nitro profiles
+.outer_P1YEjQ.custom-user-profile-theme {
+  --profile-trans: 60%;
+  --profile-prime-trans: color-mix(var(--profile-gradient-primary-color), transparent var(--profile-trans));
+  --profile-sec-trans: color-mix(var(--profile-gradient-secondary-color), transparent var(--profile-trans));
+  --profile-gradient-overlay-color: #0007 !important;
+
+  background: linear-gradient(
+        var(--profile-prime-trans) var(--custom-user-profile-banner-height),
+        var(--profile-sec-trans) calc(100% - var(--custom-user-profile-footer-height))
+    );
+}
+@container style(--transparency-tweaks: on) {
+    .outer_P1YEjQ.custom-user-profile-theme {
+        --profile-trans: 0%;
+    }
 }
 
-//full profile
-.profile__9c3be {
-    outline: none;
-    box-shadow: none;
-    background: none;
-}
-
-//status
-.container_ab8609,
-.container_ab8609:hover {
-	--custom-status-bubble-background: var($accC);
-}
-
-//add friend
-//.lookFilled__201d5.colorBrand__201d5 {
-//    border: none;
-//    color: var($txt);
-//    background: var($acc);
-//}
-
-//connections
-.platformIconContainer__9bfb9 {
+// banner buttons
+.bannerButton_C4gRrZ {
     border: none;
+    &:hover, &:active {
+        background: var($acc);
+    }
+}
+
+// server tags, etc
+.guildTagPill_C2XpHA.guildTagPill_C2XpHA,
+.managed_IqWmhA:before {
+    border: none;
+}
+
+// game collection and activity
+.breadcrumb_s6-upr:hover .innerContainer_s6-upr,
+.clickableContainer_Bu4Al8:hover > .card_Bu4Al8 {
     background: var($accA);
 }
 
-//------------Fixes bug in 'More > Invite to Server'------------//
-.menu_c1e9c4:after { // Thanks to @skamt._ for fixing this bug <3
-    inset: 0;
-    z-index: -1;
-    content: "";
-    border-radius: 8px;
-    position: absolute;
+// pvt profile notice
+:where(.overlay_P1YEjQ) {
+    background: var($accA);
+}
+
+// roles
+.role_xL50-d, .vc-permviewer-role-button {
+    border: none;
+    color: var($txt);
+    background: var($accB);
+}
+.pillButton_xL50-d:hover,
+.vc-permviewer-role-button:hover {
+    color: var($txt);
+    background: var($accA);
+}
+
+// msg box
+.inlineContainer_2x8-Qn {border: none;}
+
+// edit profile, etc
+.menuItemInner_nitlyF:hover {background: var($accA);}
+
+
+//- full profile - //
+:root .user-profile-modal-v2 {
+    background: none;
+}
+@container style(--transparency-tweaks: on) {
+    :root .user-profile-modal-v2 {
+        background: var($main);
+    }
+}
+.editingPanelExpanded_s3DB6Y .profileContentOuter_s3DB6Y {
+    border: none;
+}
+.custom-user-profile-theme.user-profile-modal-v2 .inner_P1YEjQ { // nitro
+  --profile-trans: 60%;
+  --profile-modal-trans: color-mix(var(--profile-gradient-modal-background-color), transparent var(--profile-trans));
+  --profile-gradient-overlay-color: #0007 !important;
+
+  background: linear-gradient(
+    color-mix(in oklab, var(--profile-gradient-overlay-color) 80%, var(--profile-modal-trans)),
+    color-mix(in oklab, var(--profile-gradient-overlay-color) 20%, var(--profile-modal-trans))
+    300px
+  )
+}
+@container style(--transparency-tweaks: on) {
+    .custom-user-profile-theme.user-profile-modal-v2 .inner_P1YEjQ {
+        --profile-trans: 0%;
+    }
+}
+
+// profile edit tab
+.editingPanel_s3DB6Y.isExpanded_s3DB6Y,
+.premiumGradientBackground_kbgxEC {
+    background: none;
+}
+@container style(--transparency-tweaks: on) {
+    .editingPanel_s3DB6Y.isExpanded_s3DB6Y {
+        background: var($main);
+    }
+}
+.panel_BfN7RR {
+    border: none;
+    border-right: 1.5px solid var($accC);
     backdrop-filter: blur(var($blur));
 }
-.fixed_c1e9c4:not(#devtools-popout)::after {inset: 0 12px;}
-.submenu_c1e9c4::after {inset: 0 8px 0 8px;}
-//--------------------------------------------------------------//
+.tabButton_BfN7RR {
+    border: 2px solid var($acc);
+    background: var($accA);
+    backdrop-filter: blur(var($blur));
+}
+.tileInner_HhFoZE::after {box-shadow: none;}
 
-//improves readability
-//.defaultColor__4bd52 {color: var($txt) !important;} //bio
+// user profile
+.profile_s3DB6Y {
+    border: none;
+    outline: none;
+}
+.platformIconContainer_O2KI4e { // connections
+    border: none;
+    background: var($accA);
+}
+.container_CJLDJI:not([data-disabled=true],[data-read-only=true]):hover { // add note
+    outline: none;
+}
+.custom-user-profile-theme .profile_s3DB6Y { // nitro
+  --profile-trans: 60%;
+  --profile-prime-trans: color-mix(var(--profile-gradient-primary-color), transparent var(--profile-trans));
+  --profile-sec-trans: color-mix(var(--profile-gradient-secondary-color), transparent var(--profile-trans));
+  --profile-gradient-overlay-color: transparent !important;
 
-.editor_a99829 > div > .placeholder__1b31f {color: var($txt);} //dm this guy
+  background: linear-gradient(
+        var(--profile-prime-trans) var(--custom-user-profile-banner-height),
+        var(--profile-sec-trans) calc(100% - var(--custom-user-profile-footer-height))
+    );
+}
+@container style(--transparency-tweaks: on) {
+    .custom-user-profile-theme .profile_s3DB6Y {
+        --profile-trans: 0%;
+        --profile-gradient-overlay-color: #0007 !important;
+    }
+}
 
-//--------------Widgets--------------//
+// widgets and stuff
+.container_FNEkcu {
+    border: none;
+    background: var($accA);
+}
+.tag_E5LDT0{
+    border: none;
+    background: var($accB);
+}
 .container__62dd3 {
 	border: none;
 	background: var($accB);
 }
-
-//add menu
-.gameSearchCombobox__36be8 {
+.gameSearchCombobox__36be8 { // add menu
 	border: none;
 	backdrop-filter: blur(var($blur));
 }
-//-----------------------------------//

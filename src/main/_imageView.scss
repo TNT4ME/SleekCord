@@ -1,5 +1,9 @@
-@use '../var' as *;
+@use "../var" as *;
 
-//buttons
-.actionButtons_cc1819, .button_aec7ab {border: none;}
-.buttonInner_aec7ab {border: none;}
+// buttons
+.actionButtons_Q2cxvN, .buttonInner_zpnerZ {border: none;}
+.icon-only_F7qvhY:hover,
+.buttonInner_zpnerZ:hover {
+    background: var($accA);
+    border-color: transparent;
+}
