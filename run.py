@@ -2,16 +2,21 @@
 
 import subprocess, sys
 
+dev = False
 try:
     if sys.argv[1] == "--dev":
         dev = True
-    file = str(sys.argv[2])
-except:
-    dev = False
-    file = "./dist/SleekCordDev.theme.css"
+except: pass
 
-subprocess.run(["sass", "./src/import.scss", "./dist/import.css"], capture_output=True, text=True, check=True)
-subprocess.run(["sass", "./src/main/easterEggs.scss", "./dist/easterEggs.css"], capture_output=True, text=True, check=True)
+try:    file = str(sys.argv[2])
+except: file = "./dist/SleekCordDev.theme.css"
+
+main = subprocess.run(["sass", "./src/import.scss", "./dist/import.css"], capture_output=True, text=True, check=False).stderr
+extra = subprocess.run(["sass", "./src/main/easterEggs.scss", "./dist/easterEggs.css"], capture_output=True, text=True, check=False).stderr
 
 if dev:
-    subprocess.run(["sass", "./src/dev.scss", file], capture_output=True, text=True, check=True)
+    derr = subprocess.run(["sass", "./src/dev.scss", file], capture_output=True, text=True, check=False).stderr
+else: derr = ''
+
+err = [main, extra, derr]
+for i in err: print(i)

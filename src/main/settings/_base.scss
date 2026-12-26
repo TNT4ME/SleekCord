@@ -17,3 +17,32 @@
 .fixedContent_cR4ic2:after {
     background: none;
 }
+
+// txt
+.item_xyJHva {color: var($txt);}
+
+// hover
+.baseControlItem_FiiQ6I:hover.clickable_FiiQ6I {
+    background: var($accA);
+}
+
+// buttons
+.switchIndicator_9AraPt {
+    border: none !important;
+}
+
+// circle buttons
+.radioGroupOption_oJuRbG:not([data-disabled]):hover {
+    :not([data-selected]) {
+        .outerRadioBase_oJuRbG {
+            fill: var($accA);
+            stroke: none;
+        }
+        .innerDotRadio_oJuRbG {
+            fill: var($txt);
+        }
+    }
+    [data-selected] .outerRadioFill_oJuRbG {
+        fill: var($acc);
+    }
+}

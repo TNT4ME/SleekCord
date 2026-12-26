@@ -52,9 +52,9 @@
     --SL-linkCol: oklch(0.6836 0.1563 194.769);
     --SL-icon: var(--SL-txtCol);
 
-    --SL-msgBar: color-mix(in oklab, var(--SL-mainCol), white 25%);
+    --SL-msgBar: color-mix(in oklab, var(--SL-mainCol), #fff3);
 
-    --SL-backgroundImg: url("https:// raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png");
+    --SL-backgroundImg: url("https://raw.githubusercontent.com/rose-pine/wallpapers/refs/heads/main/illustration/block-wave-moon.png");
     --SL-imgBlur: 0px;
     --SL-imgOpacity: 0%;
 
@@ -70,7 +70,7 @@
     --SL-linkCol-light: oklch(0.5671 0.1297 194.769);
     --SL-icon-light: var(--SL-txtCol);
 
-    --SL-msgBar-light: color-mix(in oklab, var(--SL-mainCol-light), black 25%);
+    --SL-msgBar-light: color-mix(in oklab, var(--SL-mainCol-light), #0004);
 }
 
 // transparency stuff
